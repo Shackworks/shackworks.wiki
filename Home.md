@@ -1,7 +1,5 @@
 # Shackworks contributor whitepaper
 
-> Status: first draft. Written from the code and the repositories' own notes. Pages marked *Draft* or with a To write list are incomplete; fix them as you learn better.
-
 This wiki explains how Shackworks is built and why, for people who want to change it. It is not the user documentation (that lives on the [docs site](https://docs.shackworks.app)) and not the install guide. If you want to *use* Shackworks, start there. If you want to *contribute*, start here.
 
 ## What Shackworks is

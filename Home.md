@@ -1,6 +1,6 @@
 # Shackworks contributor whitepaper
 
-This wiki explains how Shackworks is built and why, for people who want to change it. It is not the user documentation (that lives on the [docs site](https://docs.shackworks.app)) and not the install guide. If you want to *use* Shackworks, start there. If you want to *contribute*, start here.
+This wiki explains how Shackworks is built and why, for people who want to change it. This is not the user documentation (please visit the [docs site](https://docs.shackworks.app) for that) and not the install guide. If you want to *use* Shackworks, start there. If you want to *contribute*, start here.
 
 ## What Shackworks is
 

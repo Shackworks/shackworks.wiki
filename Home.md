@@ -34,7 +34,7 @@ Shackworks is a self-hosted logbook for amateur radio clubs: general logging, co
 | bridge (inside `shackworks`) | Radio bridge scripts and the Windows bridge app | Node/PowerShell; C# / .NET with Avalonia |
 | `shackworks-brandkit` | Logos, palette, design tokens | SVG, PNG, CSS |
 
-Licence: the app is AGPL-3.0.
+Licence: the project is licensed under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.en.html).
 
 ## About these pages
 
